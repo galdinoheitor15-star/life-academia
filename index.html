@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Life Academia Recife | Academia em frente ao Parque da Jaqueira</title>
+<meta name="description" content="Musculação, aulas coletivas e acompanhamento de perto no Cristal Center, em frente ao Parque da Jaqueira, no Recife. Agende uma aula experimental.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1E1918">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Life Academia Recife">
+<meta property="og:description" content="Academia em frente ao Parque da Jaqueira. Agende uma aula experimental.">
+<meta property="og:image" content="https://galdinoheitor15-star.github.io/life-academia/share.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sofia-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ExerciseGym",
+  "name": "Life Academia",
+  "telephone": "+55 81 98963-2171",
+  "image": "share.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Dep. Pedro Pires Ferreira, 405, 2º andar, Cristal Center",
+    "addressLocality": "Recife",
+    "addressRegion": "PE",
+    "postalCode": "52050-480",
+    "addressCountry": "BR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -8.0386543, "longitude": -34.9047828 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "05:00", "closes": "22:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "14:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "08:00", "closes": "12:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/lifeacademiarecife/", "https://www.facebook.com/LifeAcademiaRecife/"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="#topo" aria-label="Life Academia, início"><img src="logo.svg" alt="" width="108" height="40"></a>
+  <nav class="nav-links" aria-label="Principal">
+    <a href="#estrutura">Estrutura</a>
+    <a href="#aulas">Aulas</a>
+    <a href="#planos">Planos</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#local">Onde fica</a>
+  </nav>
+  <a class="btn btn-sand nav-cta" data-wa="Olá! Quero agendar uma aula experimental na Life." href="https://wa.me/5581989632171" target="_blank" rel="noopener">Agendar aula</a>
+  <button class="nav-toggle" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="sr" id="menuLabel">Abrir menu</span><i></i><i></i></button>
+</header>
+
+<div class="menu" id="menu" data-lenis-prevent hidden>
+  <nav aria-label="Menu do celular">
+    <a href="#estrutura">Estrutura</a>
+    <a href="#aulas">Aulas</a>
+    <a href="#planos">Planos</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#local">Onde fica</a>
+  </nav>
+  <p><span data-status></span></p>
+</div>
+
+<main id="conteudo">
+
+<!-- HERO: o vídeo encolhe para dentro das letras da logo -->
+<section class="hero" id="topo">
+  <div class="stage">
+    <video class="hero-video" id="heroVideo" muted loop playsinline preload="metadata" poster="media/hero.webp" aria-hidden="true" tabindex="-1"></video>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <canvas class="hero-mask" id="heroMask" aria-hidden="true"></canvas>
+    <div class="hero-copy" id="heroCopy">
+      <p class="status"><span data-status>Seg. a sex., das 5h às 22h</span></p>
+      <h1>Academia de frente para o Parque da Jaqueira</h1>
+      <p class="lead">Musculação, aulas coletivas e professores por perto, no 2º andar do Cristal Center, no Recife.</p>
+      <div class="actions">
+        <a class="btn btn-sand" data-wa="Olá! Quero agendar uma aula experimental na Life." href="https://wa.me/5581989632171" target="_blank" rel="noopener">Agendar aula experimental</a>
+        <a class="btn btn-line" href="#estrutura">Ver a estrutura</a>
+      </div>
+    </div>
+    <p class="hero-tag" id="heroTag" aria-hidden="true">Gym and beyond</p>
+  </div>
+</section>
+
+<section class="manifesto" aria-label="Sobre a Life">
+  <p class="wrap" id="manifesto">São mais de 20 anos na Zona Norte do Recife. Aqui não importa quanto tempo você tem, o seu ritmo ou por onde está começando. Você dá o primeiro passo e a nossa equipe acompanha os próximos.</p>
+</section>
+
+<!-- VISTA: quadros controlados pela rolagem -->
+<section class="vista" id="vista" aria-labelledby="vistaTitulo">
+  <div class="stage">
+    <canvas id="vistaCanvas" role="img" aria-label="Sala de coletivas da Life com a luz do sol entrando pela parede de vidro, bicicletas e as árvores do Parque da Jaqueira ao fundo"></canvas>
+    <div class="vista-shade" aria-hidden="true"></div>
+    <div class="vista-copy">
+      <h2 id="vistaTitulo" class="beat">O parque entra pela janela</h2>
+      <p class="beat">Vidro do chão ao teto, luz do dia e copa de árvore durante o treino.</p>
+      <p class="beat">Quando chove no parque, aqui dentro o treino continua.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ESTRUTURA -->
+<section class="estrutura" id="estrutura" aria-labelledby="estTitulo">
+  <div class="stage">
+    <div class="track" id="track" tabindex="0" role="group" aria-label="Espaços da academia">
+      <header class="est-intro">
+        <h2 id="estTitulo">Por dentro da Life</h2>
+        <p>Salão climatizado, equipamentos de força e cardio, sala de coletivas e café, no 2º andar do Cristal Center.</p>
+      </header>
+      <figure class="room room-wide">
+        <video muted loop playsinline preload="none" poster="media/hero.webp" data-src="media/hero.mp4" aria-hidden="true" tabindex="-1"></video>
+        <figcaption><strong>Cardio</strong><span>Esteiras viradas para as árvores</span></figcaption>
+      </figure>
+      <figure class="room">
+        <video muted loop playsinline preload="none" poster="media/pesos.webp" data-src="media/pesos.mp4" aria-hidden="true" tabindex="-1"></video>
+        <figcaption><strong>Pesos livres</strong><span>Halteres com a marca da casa</span></figcaption>
+      </figure>
+      <figure class="room room-low">
+        <video muted loop playsinline preload="none" poster="media/musculacao.webp" data-src="media/musculacao.mp4" aria-hidden="true" tabindex="-1"></video>
+        <figcaption><strong>Musculação</strong><span>Máquinas e cabos no salão principal</span></figcaption>
+      </figure>
+      <figure class="room room-wide">
+        <img src="media/vista/060.webp" alt="" loading="lazy" width="1600" height="900">
+        <figcaption><strong>Sala de coletivas</strong><span>Espelho, piso amadeirado e vista para o parque</span></figcaption>
+      </figure>
+      <figure class="room">
+        <video muted loop playsinline preload="none" poster="media/bike.webp" data-src="media/bike.mp4" aria-hidden="true" tabindex="-1"></video>
+        <figcaption><strong>Bikes</strong><span>Ao lado da parede de vidro</span></figcaption>
+      </figure>
+      <figure class="room room-low">
+        <video muted loop playsinline preload="none" poster="media/cafe.webp" data-src="media/cafe.mp4" aria-hidden="true" tabindex="-1"></video>
+        <figcaption><strong>O Café do Poeta</strong><span>Para a conversa depois do treino</span></figcaption>
+      </figure>
+    </div>
+    <div class="est-bar" aria-hidden="true"><i id="estBar"></i></div>
+  </div>
+</section>
+
+<!-- AULAS -->
+<section class="aulas paper" id="aulas" aria-labelledby="aulasTitulo">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="aulasTitulo">Aulas para quem não quer só musculação</h2>
+      <p>A grade muda durante o ano. Peça os horários desta semana pelo WhatsApp.</p>
+    </div>
+    <ul class="aula-list" id="aulaList">
+      <li data-media="yoga"><img src="media/yoga.webp" alt="" loading="lazy" width="640" height="1138"><h3>Yoga</h3><p>Alongamento, respiração e equilíbrio</p></li>
+      <li data-media="danca"><img src="media/danca.webp" alt="" loading="lazy" width="640" height="1138"><h3>Dança e zumba</h3><p>Zumba com o professor Tiago</p></li>
+      <li data-media="local"><img src="media/local.webp" alt="" loading="lazy" width="640" height="1138"><h3>Localizada</h3><p>Força e coordenação com o professor Beto Medeiros</p></li>
+      <li data-media="funcional"><img src="media/equipe.webp" alt="" loading="lazy" width="1280" height="720"><h3>Funcional</h3><p>Circuito com o peso do corpo e acessórios</p></li>
+      <li data-media="ballet"><img src="media/vista-m/030.webp" alt="" loading="lazy" width="720" height="1252"><h3>Ballet</h3><p>Postura e controle na sala de coletivas</p></li>
+    </ul>
+    <a class="btn btn-ink" data-wa="Olá! Pode me enviar a grade de aulas coletivas desta semana?" href="https://wa.me/5581989632171" target="_blank" rel="noopener">Pedir a grade da semana</a>
+  </div>
+  <div class="aula-float" id="aulaFloat" aria-hidden="true"></div>
+</section>
+
+<!-- LIFE PLUS -->
+<section class="plus" id="life-plus" aria-labelledby="plusTitulo">
+  <div class="plus-media">
+    <video muted loop playsinline preload="none" poster="media/plus.webp" data-src="media/plus.mp4" aria-hidden="true" tabindex="-1"></video>
+  </div>
+  <div class="plus-copy">
+    <h2 id="plusTitulo">Life Plus: treino com alguém do seu lado</h2>
+    <p class="lead">É o programa de acompanhamento individual da Life, para quem cansou de treinar sem direção.</p>
+    <ul class="plus-list">
+      <li><strong>2 a 4 vezes por semana</strong><span>com um profissional no seu treino</span></li>
+      <li><strong>Avaliação física todo mês</strong><span>para medir o que mudou e ajustar o plano</span></li>
+      <li><strong>Acompanhamento nutricional</strong><span>junto com o treino</span></li>
+      <li><strong>4 passes por mês</strong><span>para trazer quem você quiser</span></li>
+      <li><strong>Canal exclusivo de atendimento</strong><span>com prioridade para dúvidas e agendamentos</span></li>
+    </ul>
+    <a class="btn btn-sand" data-wa="Olá! Quero conhecer o programa Life Plus." href="https://wa.me/5581989632171" target="_blank" rel="noopener">Conhecer o Life Plus</a>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section class="planos paper" id="planos" aria-labelledby="planosTitulo">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="planosTitulo">Planos e mensalidades</h2>
+      <p>Comece por uma aula experimental. A recepção envia os valores atuais e as condições do contrato pelo WhatsApp.</p>
+    </div>
+    <div class="plan-grid">
+      <article class="plan">
+        <h3>Life</h3>
+        <p class="price" data-preco="life">Valor com a recepção</p>
+        <ul>
+          <li>Musculação e cardio</li>
+          <li>Aulas coletivas: confirme a inclusão com a recepção</li>
+          <li>Professores no salão</li>
+          <li>Aberta também aos domingos</li>
+        </ul>
+        <a class="btn btn-ink" data-wa="Olá! Quero saber o valor da mensalidade do plano Life." href="https://wa.me/5581989632171" target="_blank" rel="noopener">Pedir valor do Life</a>
+      </article>
+      <article class="plan plan-plus">
+        <h3>Life Plus</h3>
+        <p class="price" data-preco="plus">Valor com a recepção</p>
+        <ul>
+          <li>Acompanhamento de 2 a 4 vezes por semana</li>
+          <li>Avaliação física mensal</li>
+          <li>Acompanhamento nutricional</li>
+          <li>4 passes por mês para convidados</li>
+          <li>Canal exclusivo com prioridade</li>
+        </ul>
+        <a class="btn btn-sand" data-wa="Olá! Quero saber o valor do Life Plus." href="https://wa.me/5581989632171" target="_blank" rel="noopener">Pedir valor do Life Plus</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPE -->
+<section class="equipe" id="equipe" aria-labelledby="equipeTitulo">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="equipeTitulo">Procure a camisa da Life</h2>
+      <p>É quem está no salão e na sala de coletivas para tirar dúvida, corrigir o movimento e ajustar a carga com você.</p>
+    </div>
+  </div>
+  <div class="faces" id="faces" tabindex="0" role="group" aria-label="Fotos da equipe">
+    <figure data-eq="eq1"><div><img src="media/eq1.webp" alt="Integrante da equipe com camisa verde da Life e crachá" loading="lazy" width="800" height="1000"></div></figure>
+    <figure data-eq="eq6"><div><img src="media/eq6.webp" alt="Integrante da equipe sorrindo durante o alongamento na aula de yoga" loading="lazy" width="800" height="1000"></div></figure>
+    <figure data-eq="eq4"><div><img src="media/eq4.webp" alt="Professor Beto Medeiros na sala de coletivas" loading="lazy" width="800" height="1000"></div></figure>
+    <figure data-eq="eq2"><div><img src="media/eq2.webp" alt="Integrante da equipe com camisa verde da Life ao lado de um aparelho" loading="lazy" width="800" height="1000"></div></figure>
+    <figure data-eq="eq5"><div><img src="media/eq5.webp" alt="Integrante da equipe de óculos, com camisa preta da Life" loading="lazy" width="800" height="1000"></div></figure>
+  </div>
+  <p class="wrap cref">Registro no Conselho Regional de Educação Física: CREF 000109-PJ</p>
+</section>
+
+<!-- AVALIAÇÕES -->
+<section class="reviews" id="avaliacoes" aria-labelledby="revTitulo">
+  <div class="wrap">
+    <div class="rev-head">
+      <h2 id="revTitulo">O que os alunos escrevem no Google</h2>
+      <p class="score"><b id="nota" data-valor="4.2">4,2</b><span>de 5, em 186 avaliações<br>consulta de 28/12/2026</span></p>
+    </div>
+    <div class="rev-grid" id="revGrid" tabindex="0" role="group" aria-label="Avaliações de alunos">
+      <div class="rev-col">
+        <blockquote><p>Sou aluna da Life há 5 anos e não troco por nada. A academia é uma verdadeira referência em Recife, com um ambiente agradável, acolhedor e um atendimento humanizado.</p><footer>Raytsa Odara<span>5 estrelas, nov. 2025, trecho</span></footer></blockquote>
+        <blockquote class="big"><p>Atenção dos professores dispensa personal! Vale todo o trânsito!</p><footer>Dani Urquiza<span>5 estrelas, abr. 2025</span></footer></blockquote>
+        <blockquote><p>Excelente!! Tem uma vista incrível, equipamentos de qualidade e ótimo atendimento.</p><footer>Iara Araújo<span>5 estrelas, dez. 2026</span></footer></blockquote>
+      </div>
+      <div class="rev-col">
+        <blockquote class="big"><p>Mesmo nos horários com muita gente não fica tumultuado, fica um clima agradável entre todos!</p><footer>Cristiane Neves<span>5 estrelas, abr. 2026, trecho</span></footer></blockquote>
+        <blockquote><p>Os treinadores são sempre atenciosos, presentes e comprometidos, e têm sido fundamentais para que eu continue evoluindo e alcançando meus objetivos.</p><footer>Les Diaz<span>5 estrelas, jul. 2025, trecho</span></footer></blockquote>
+        <blockquote><p>Vista maravilhosa, ótima estrutura e os melhores professores!!!</p><footer>Pedro Paulo Silva<span>5 estrelas, jul. 2023</span></footer></blockquote>
+      </div>
+      <div class="rev-col">
+        <blockquote><p>Profissionais super atenciosos, ambiente sempre limpo, bem climatizada e ainda com uma vista linda. Sem dúvidas, é um lugar onde a gente realmente se sente bem.</p><footer>Filipe Guilherme<span>5 estrelas, nov. 2025, trecho</span></footer></blockquote>
+        <blockquote><p>Estrutura top e profissionais qualificados. Academia life é como uma família para mim</p><footer>Luiza Tavares<span>5 estrelas, jul. 2023, trecho</span></footer></blockquote>
+        <blockquote class="big"><p>Não existe academia parecida, é um privilégio treinar aqui!!</p><footer>Joao Felipe Campello<span>5 estrelas, jul. 2023, trecho</span></footer></blockquote>
+      </div>
+    </div>
+    <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&amp;query=Academia%20Life%20Recife&amp;query_place_id=ChIJVVVVFfsYqwcR_rQLUSrW24s" target="_blank" rel="noopener">Ler todas no Google</a>
+  </div>
+</section>
+
+<!-- LOCAL E CONTATO -->
+<section class="local" id="local" aria-labelledby="localTitulo">
+  <div class="wrap">
+    <h2 id="localTitulo">Cristal Center, em frente ao Parque da Jaqueira</h2>
+    <div class="local-grid">
+      <div class="map"><iframe title="Mapa da Life Academia no Recife" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Academia%20Life%2C%20R.%20Dep.%20Pedro%20Pires%20Ferreira%2C%20405%2C%20Recife&amp;hl=pt-BR&amp;z=16&amp;output=embed"></iframe></div>
+      <div class="info">
+        <address>
+          R. Dep. Pedro Pires Ferreira, 405<br>2º andar, Cristal Center<br>Graças, Recife, PE, 52050-480
+        </address>
+        <p class="info-links">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Academia%20Life%20Recife&amp;destination_place_id=ChIJVVVVFfsYqwcR_rQLUSrW24s" target="_blank" rel="noopener">Traçar rota</a>
+          <a href="tel:+5581989632171">(81) 98963-2171</a>
+          <a href="https://www.instagram.com/lifeacademiarecife/" target="_blank" rel="noopener">@lifeacademiarecife</a>
+        </p>
+        <table class="hours">
+          <caption><span data-status>Horário de funcionamento</span></caption>
+          <tbody>
+            <tr data-dias="1,2,3,4,5"><th scope="row">Segunda a sexta</th><td>5h às 22h</td></tr>
+            <tr data-dias="6"><th scope="row">Sábado</th><td>8h às 14h</td></tr>
+            <tr data-dias="0"><th scope="row">Domingo</th><td>8h às 12h</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Feriados e datas especiais saem no Instagram.</p>
+      </div>
+      <form class="form" id="form" novalidate>
+        <h3>Agende sua aula experimental</h3>
+        <div class="field">
+          <label for="fNome">Seu nome</label>
+          <input id="fNome" name="nome" type="text" autocomplete="name" required aria-describedby="eNome">
+          <p class="err" id="eNome" hidden>Escreva seu nome para a recepção saber com quem fala.</p>
+        </div>
+        <div class="field">
+          <label for="fObj">O que você quer treinar</label>
+          <select id="fObj" name="objetivo">
+            <option>Musculação</option><option>Yoga</option><option>Dança e zumba</option><option>Localizada</option><option>Funcional</option><option>Ballet</option><option>Life Plus</option><option>Ainda não sei</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fTurno">Melhor período</label>
+          <select id="fTurno" name="turno"><option>Manhã</option><option>Tarde</option><option>Noite</option><option>Fim de semana</option></select>
+        </div>
+        <button class="btn btn-sand" type="submit">Abrir conversa no WhatsApp</button>
+        <p class="note">A mensagem abre pronta no seu WhatsApp. O site não guarda seus dados.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <img class="foot-logo" src="logo.svg" alt="Life, gym and beyond" width="358" height="133" loading="lazy">
+    <div class="foot-row">
+      <p>Life Academia, Recife. CREF 000109-PJ</p>
+      <p><a href="https://www.instagram.com/lifeacademiarecife/" target="_blank" rel="noopener">Instagram</a> <a href="https://www.facebook.com/LifeAcademiaRecife/" target="_blank" rel="noopener">Facebook</a> <a href="#topo">Voltar ao topo</a></p>
+    </div>
+  </div>
+</footer>
+
+<button class="pause" id="pauseBtn" type="button" aria-label="Pausar vídeos"><i></i></button>
+
+<div class="dock" id="dock">
+  <a class="btn btn-sand" data-wa="Olá! Quero agendar uma aula experimental na Life." href="https://wa.me/5581989632171" target="_blank" rel="noopener">Agendar no WhatsApp</a>
+  <a class="btn btn-line" href="#local">Onde fica</a>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/logo-path.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/SplitText.min.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
